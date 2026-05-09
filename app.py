@@ -2,7 +2,7 @@ import streamlit as st
 from pymongo import MongoClient
 import pandas as pd
 
-# conexão mongodb
+
 client = MongoClient("mongodb://mongodb:27017/")
 
 db = client["eshop"]
@@ -15,7 +15,7 @@ menu = st.sidebar.selectbox(
     ["Inserir", "Consultar", "Editar", "Excluir"]
 )
 
-# INSERIR
+
 if menu == "Inserir":
 
     nome = st.text_input("Nome")
@@ -30,7 +30,7 @@ if menu == "Inserir":
 
         st.success("Cliente cadastrado!")
 
-# CONSULTAR
+
 elif menu == "Consultar":
 
     dados = list(colecao.find())
@@ -41,7 +41,7 @@ elif menu == "Consultar":
 
         st.dataframe(df)
 
-# EDITAR
+
 elif menu == "Editar":
 
     email = st.text_input("Email do cliente")
@@ -56,7 +56,7 @@ elif menu == "Editar":
 
         st.success("Atualizado!")
 
-# EXCLUIR
+
 elif menu == "Excluir":
 
     email = st.text_input("Email")
