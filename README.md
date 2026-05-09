@@ -114,4 +114,4 @@ O objetivo do projeto é demonstrar a utilização de tecnologias modernas de ba
 
 # Autor
 
-Projeto desenvolvido para a disciplina de Banco de Dados e Big Data.
+Projeto desenvolvido para a disciplina de Banco de Dados e Big Data.# Trabalho-da-mat-ria-Advanced-Databases-and-Big-Data-feito-por-Antony
